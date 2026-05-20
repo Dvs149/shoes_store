@@ -1,6 +1,19 @@
 #!/bin/bash
 echo "Starting SoleX Shoes Store..."
 
+cleanup() {
+  echo ""
+  echo "Stopping all servers..."
+  kill -- -$BACKEND_PID -$FRONTEND_PID 2>/dev/null
+  wait $BACKEND_PID $FRONTEND_PID 2>/dev/null
+  echo "All servers stopped."
+  exit 0
+}
+
+trap cleanup SIGINT SIGTERM
+
+set -m
+
 # Start Laravel backend
 cd "$(dirname "$0")/backend"
 php artisan serve --port=8000 &

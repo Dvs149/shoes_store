@@ -1,0 +1,13 @@
+import api from './axios'
+export const getProducts = params => api.get('/products', { params })
+export const getFeatured = () => api.get('/products/featured')
+export const getProduct = id => api.get(`/products/${id}`)
+export const getCategories = () => api.get('/categories')
+export const adminGetProducts = params => api.get('/admin/products', { params })
+export const adminCreateProduct = d => api.post('/admin/products', d)
+export const adminUpdateProduct = (id, d) => api.put(`/admin/products/${id}`, d)
+export const adminDeleteProduct = id => api.delete(`/admin/products/${id}`)
+export const adminGetCategories = () => api.get('/admin/categories')
+export const adminCreateCategory = d => api.post('/admin/categories', d)
+export const adminUpdateCategory = (id, d) => api.put(`/admin/categories/${id}`, d)
+export const adminDeleteCategory = id => api.delete(`/admin/categories/${id}`)

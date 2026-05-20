@@ -1,0 +1,37 @@
+Based on what's already in your project (auth, products, cart, checkout, orders, wishlist, profile, admin panel), here's what's commonly added to e-commerce projects:
+
+Shopping Experience
+
+Product reviews & star ratings
+Product search bar (with filters)
+Related / recommended products on product detail page
+Recently viewed products
+Size guide modal
+Checkout & Orders
+
+Coupon / discount code system
+Multiple saved addresses (address book)
+Order tracking with status timeline
+Return / refund request flow
+Cash on delivery + online payment (Stripe/Razorpay)
+Admin Panel
+
+Revenue charts & sales analytics on dashboard
+Inventory management (stock levels, low-stock alerts)
+Coupon management (create/disable codes)
+Banner / homepage hero management
+Order status updates with email notifications
+Marketing & Retention
+
+Newsletter subscription (footer email signup)
+Flash sales with countdown timer
+Bundle deals / "Buy X get Y" offers
+Loyalty points system
+Trust & SEO
+
+Product Q&A section
+"In stock / Out of stock" badges
+Social share buttons on products
+Meta tags / SEO-friendly URLs
+Which of these would you like to add? The most impactful ones for a demo project are usually product reviews, coupon codes, and a search bar — they're visible features users immediately notice.
+
